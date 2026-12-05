@@ -8,6 +8,26 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="intro" id="intro">
+  <svg class="flower" viewBox="0 0 200 300" aria-hidden="true">
+    <path class="stem" pathLength="1" d="M100 290 C 95 230, 108 190, 100 140"/>
+    <path class="leaf l1" d="M100 235 C 70 225, 55 200, 58 185 C 85 190, 98 210, 100 235Z"/>
+    <path class="leaf l2" d="M100 205 C 130 195, 145 172, 142 158 C 115 163, 102 182, 100 205Z"/>
+    <g transform="translate(100 120)">
+      <g transform="rotate(0)"><ellipse class="petal" style="--i:0" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(45)"><ellipse class="petal alt" style="--i:1" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(90)"><ellipse class="petal" style="--i:2" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(135)"><ellipse class="petal alt" style="--i:3" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(180)"><ellipse class="petal" style="--i:4" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(225)"><ellipse class="petal alt" style="--i:5" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(270)"><ellipse class="petal" style="--i:6" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <g transform="rotate(315)"><ellipse class="petal alt" style="--i:7" cx="0" cy="-34" rx="14" ry="32"/></g>
+      <circle class="core" r="14"/>
+    </g>
+  </svg>
+  <p class="intro-text" id="introText"></p>
+  <button class="intro-next" id="introNext">Next</button>
+</div>
 <main>
   <div class="book" id="book" aria-label="Anniversary card"></div>
   <div class="nav">
