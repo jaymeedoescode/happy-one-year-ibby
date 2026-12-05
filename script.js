@@ -83,3 +83,23 @@ book.addEventListener("touchend", function(e){
   if(Math.abs(dx) > 40){ go(dx < 0 ? 1 : -1); }
 });
 render();
+
+(function(){
+  var intro = document.getElementById("intro");
+  var txt = document.getElementById("introText");
+  var btn = document.getElementById("introNext");
+  var msg = "One year ago today, something happened.";
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function showBtn(){ btn.classList.add("show"); btn.focus(); }
+  function type(i){
+    txt.textContent = msg.slice(0, i);
+    if(i < msg.length){ setTimeout(function(){ type(i + 1); }, 55); }
+    else { setTimeout(showBtn, 500); }
+  }
+  if(still){ txt.textContent = msg; showBtn(); }
+  else { setTimeout(function(){ type(1); }, 3600); }
+  btn.addEventListener("click", function(){
+    intro.classList.add("gone");
+    setTimeout(function(){ intro.remove(); }, 900);
+  });
+})();
